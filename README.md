@@ -2,8 +2,8 @@
 
 An interactive CLI and packaged web UI for visualizing TypeScript and JavaScript module dependency graphs, tracing import origins, and comparing snapshots over time.
 
-<img width="2728" height="1846" alt="modviz bubble graph of a monorepo, modules clustered by package" src="https://github.com/user-attachments/assets/e19ff9f0-d326-42fe-a432-babb653f9f62" />
-<img width="2742" height="1422" alt="modviz hierarchy flamegraph of the imports reachable from an entrypoint" src="https://github.com/user-attachments/assets/7b9590cb-ab1f-4971-a61b-7d2df903202b" />
+<img width="2560" height="1600" alt="modviz bubble graph of a demo monorepo, modules clustered by package" src="https://raw.githubusercontent.com/astahmer/modviz/main/docs/screenshots/bubble-graph.png" />
+<img width="2560" height="1600" alt="modviz hierarchy flamegraph of the imports reachable from an entrypoint" src="https://raw.githubusercontent.com/astahmer/modviz/main/docs/screenshots/hierarchy-flamegraph.png" />
 
 ## 🚀 Features
 
@@ -76,7 +76,7 @@ MODVIZ_LLM_API_KEY=... pnpm exec modviz analyze src/index.ts --llm-analyze --llm
 
 ```bash
 pnpm exec modviz analyze src/index.ts --node-modules --package=googleapis
-pnpm exec modviz analyze src/index.ts --node-modules --node=src/adapter-rest/register-app-routes.ts
+pnpm exec modviz analyze src/index.ts --node-modules --node=src/routes/index.ts
 ```
 
 ### Save named snapshots to history
@@ -263,5 +263,5 @@ The `modgraph/` directory inlines the [`@astahmer/module-graph`](https://github.
 - **Documentation**: Generate visual documentation of your codebase structure
 - **Change Review**: Compare snapshots before and after a refactor to confirm which dependency edges moved
 
-<img width="1284" height="711" alt="image" src="https://github.com/user-attachments/assets/45759db3-dd6d-417a-9537-aca596349065" />
-<img width="1290" height="888" alt="image" src="https://github.com/user-attachments/assets/342fdbef-961e-44f4-bd49-f3ece076184e" />
+<img width="2560" height="1600" alt="modviz compare view: node, edge and package deltas between two snapshots" src="https://raw.githubusercontent.com/astahmer/modviz/main/docs/screenshots/compare-summary.png" />
+<img width="2560" height="1600" alt="modviz compare view: added and removed edges and packages" src="https://raw.githubusercontent.com/astahmer/modviz/main/docs/screenshots/compare-changes.png" />
