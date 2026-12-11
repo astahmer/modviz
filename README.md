@@ -2,8 +2,8 @@
 
 An interactive CLI and packaged web UI for visualizing TypeScript and JavaScript module dependency graphs, tracing import origins, and comparing snapshots over time.
 
-<img width="2728" height="1846" alt="image" src="https://github.com/user-attachments/assets/e19ff9f0-d326-42fe-a432-babb653f9f62" />
-<img width="2742" height="1422" alt="image" src="https://github.com/user-attachments/assets/7b9590cb-ab1f-4971-a61b-7d2df903202b" />
+<img width="2728" height="1846" alt="modviz bubble graph of a monorepo, modules clustered by package" src="https://github.com/user-attachments/assets/e19ff9f0-d326-42fe-a432-babb653f9f62" />
+<img width="2742" height="1422" alt="modviz hierarchy flamegraph of the imports reachable from an entrypoint" src="https://github.com/user-attachments/assets/7b9590cb-ab1f-4971-a61b-7d2df903202b" />
 
 ## 🚀 Features
 
