@@ -14,7 +14,7 @@ An interactive CLI and packaged web UI for visualizing TypeScript and JavaScript
 - **File Import/Export**: Load existing graph data or export filtered views
 - **Node Inspection**: Detailed view of imports, exports, and unused exports
 - **Dependency Trace View**: Explain why a package or module is present by reading captured origin chains
-- **TypeScript Support**: Fully supports TypeScript projects with proper resolution
+- **TypeScript inputs**: Analyzes `.ts` and `.tsx` modules alongside JavaScript
 
 ## 📦 Installation
 
@@ -41,12 +41,6 @@ pnpm exec modviz analyze src/index.ts --ui
 
 This serves the prebuilt production UI from the packaged `dist/client` and `dist/server` assets instead of rebuilding with Vite on every run.
 The UI also polls the graph JSON file timestamp and refreshes automatically when the snapshot changes on disk.
-
-Build the packaged runtime once as the library author:
-
-```bash
-pnpm run build
-```
 
 ### Generate graph data only (no UI)
 
